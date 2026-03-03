@@ -1,0 +1,57 @@
+.add-products{
+    height: 90vh;
+  background-color: rgb(57, 6, 105);
+    .header{
+        h1{
+            text-align: center;
+            text-transform: uppercase;
+            background-color:plum;
+            color: purple;
+            padding: 1vh 1vh;
+
+        }
+    }
+    .form-box{
+
+        h2{
+            text-transform: uppercase;
+            text-align: center;
+            padding: 1vh 0;
+            color:white;
+            background-color: purple;
+        }
+       border: solid 5px white;
+       height:500px;
+       width: 700px;
+       margin:10vh auto;
+       background-color: plum ;
+       box-shadow: 1px 1px 10px rgb(230, 189, 189);
+
+        input,select{
+            height: 40px;
+            width: 250px;
+            margin: 3vh 5vh;
+            outline: none;
+        }
+        input,select::placeholder{
+            text-align: center;
+            color: purple;
+            font-size: 15px;
+
+        }
+       
+        button{
+            margin: 2vh 30vh;
+            height: 40px;
+            width: 200px;
+            padding: .5vh 1vh;
+            background-color: purple;
+            border: none;
+            color:white;
+            font-size: 15px;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+
+    }
+}

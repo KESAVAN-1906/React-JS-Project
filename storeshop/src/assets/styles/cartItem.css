@@ -1,0 +1,70 @@
+.cart-items{
+     background-color: rgb(57, 6, 105);
+     /* height: 100vh; */
+    h2{
+        text-align: center;
+        padding:2vh 0;
+        background-color: plum;
+        color: purple;
+        font-weight: 900;
+      
+    }
+    .container{
+        table{
+            border-collapse: collapse;
+            margin:auto;
+            margin-top: 5vh;
+            border: solid 5px white;
+            background-color: plum;
+            width: 1000px;
+            thead{
+                tr,th{
+                   border: solid 2px white;
+                    padding: 2vh 2vh;
+                    color:white;
+                      background-color: purple;
+                    
+                }
+
+            }
+            tbody{
+
+                tr{
+
+                    td{
+                        /* color: purple; */
+                        padding: 0vh 2vh;
+                        border:solid 2px white;
+                      
+
+                        img{
+                            margin: 1vh 1vh;
+                            
+                        }
+                        button{
+                            height: 40px;
+                            width: 100px;
+                            font-size: 15px;
+                            font-weight: 600;
+                            background-color: red;
+                            color: white;
+                            border: none;
+                            transition:transform .1s ease-in-out;
+                        }
+                        button:active{
+                            transform: scale(.8);
+                        }
+
+                    }
+                    
+                }tr:nth-child(even){
+                    background-color:purple;
+                    color:white;
+                    
+                   
+                }
+
+            }
+        }
+    }
+}
